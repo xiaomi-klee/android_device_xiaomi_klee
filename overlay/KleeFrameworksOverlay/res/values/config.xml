@@ -4,6 +4,9 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
+    <!-- Enables or disables haptic effect when the text insertion/selection handle is moved
+         manually by the user. -->
+    <bool name="config_enableHapticTextHandle">true</bool>
 
     <!-- Flag indicating whether we should enable the automatic brightness.
          Software implementation will be used if config_hardware_auto_brightness_available is not set -->
