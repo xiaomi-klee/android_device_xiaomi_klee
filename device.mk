@@ -272,6 +272,7 @@ PRODUCT_PACKAGES += \
     KleeFrameworksOverlay \
     KleeSecureElementOverlay \
     KleeSettingsOverlay \
+    KleeSettingsProviderOverlay \
     KleeSystemUIOverlay
 
 PRODUCT_PACKAGES += \
