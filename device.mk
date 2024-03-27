@@ -277,7 +277,8 @@ PRODUCT_PACKAGES += \
     KleeSystemUIOverlay
 
 PRODUCT_PACKAGES += \
-    KleeApertureOverlay
+    KleeApertureOverlay \
+    KleeLineageSettingsOverlay
 
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
