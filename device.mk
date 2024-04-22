@@ -270,6 +270,7 @@ $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 PRODUCT_PACKAGES += \
     KleeCarrierConfigOverlay \
     KleeFrameworksOverlay \
+    KleeNfcOverlay \
     KleeSecureElementOverlay \
     KleeSettingsOverlay \
     KleeSettingsProviderOverlay \
