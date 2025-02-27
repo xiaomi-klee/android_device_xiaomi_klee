@@ -5,6 +5,9 @@ ro.audio.ihaladaptervendorextension_enabled=true
 ro.audio.usb.period_us=16000
 ro.camera.sound.forced=0
 
+# Display
+sys.brightness.disable_gamma_conversion=true
+
 # Radio
 ro.vendor.imeisv=09
 ro.fota.oem=Xiaomi
