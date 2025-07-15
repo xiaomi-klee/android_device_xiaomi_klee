@@ -714,4 +714,7 @@
          Note: If the display supports multiple resolutions, please define the path config based on
          the highest resolution so that it can be scaled correctly in each resolution. -->
     <string name="config_mainDisplayShape" translatable="false">M190 0h888a190 190 0 0 1 190 190v2376a190 190 0 0 1 -190 190h-888a190 190 0 0 1 -190 -190v-2376a190 190 0 0 1 190 -190z</string>
+
+    <!-- Whether to enable fp unlock when screen turns off on udfps devices -->
+    <bool name="config_screen_off_udfps_enabled">true</bool>
 </resources>
