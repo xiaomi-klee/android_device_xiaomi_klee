@@ -382,6 +382,7 @@ vendor.connsys.driver.ready=no
 
 # Sensors
 ro.vendor.mtk.sensor.support=yes
+ro.vendor.sensors.xiaomi.udfps=true
 
 # TEE
 ro.vendor.mtk_mitee_support=1
