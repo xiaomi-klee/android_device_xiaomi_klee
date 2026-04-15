@@ -196,6 +196,8 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/init/android.hardware.graphics.composer@3.3-service.rc',
     ): blob_fixup()
         .regex_replace('.*writepid.*\n', ''),
+    'vendor/etc/vintf/manifest/manifest_media_c2_default.xml': blob_fixup()
+        .regex_replace('    <fqname>IComponentStore/dolby</fqname>\n', ''),
     'vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V5-ndk.so', 'android.media.audio.common.types-V3-ndk.so')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
