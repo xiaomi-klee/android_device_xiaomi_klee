@@ -159,6 +159,11 @@ blob_fixups: blob_fixups_user_type = {
         .replace_needed('libkeymint.so', 'libkeymint_V3.so'),
     'vendor/etc/init/hw/init.batterysecret.rc': blob_fixup()
         .regex_replace('    seclabel u:r:batterysecret:s0\n', ''),
+    (
+        'vendor/etc/init/android.hardware.graphics.allocator-V2-service-mediatek.rc',
+        'vendor/etc/init/android.hardware.graphics.composer@3.3-service.rc',
+    ): blob_fixup()
+        .regex_replace('.*writepid.*\n', ''),
     'vendor/lib64/hw/android.hardware.audio.effect.aidl-impl-mediatek.so': blob_fixup()
         .replace_needed('android.media.audio.common.types-V5-ndk.so', 'android.media.audio.common.types-V3-ndk.so')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
