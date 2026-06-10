@@ -378,6 +378,8 @@ PRODUCT_PACKAGES += \
     vndservicemanager
 
 # Wifi
+PRODUCT_CFI_INCLUDE_PATHS += hardware/mediatek/wlan/wpa_supplicant_8_lib
+
 PRODUCT_PACKAGES += \
     android.hardware.wifi-service \
     hostapd \
