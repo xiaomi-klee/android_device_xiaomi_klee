@@ -453,6 +453,12 @@
       "Value": "EXPENSIVE_RENDERING"
     },
     {
+      "PowerHint": "EXPENSIVE_RENDERING",
+      "Node": "GpuPwrLevel",
+      "Duration": 0,
+      "Value": "20"
+    },
+    {
       "PowerHint": "GAME_LOADING",
       "Node": "MemFreq",
       "Duration": 0,
