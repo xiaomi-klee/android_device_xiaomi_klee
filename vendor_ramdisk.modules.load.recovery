@@ -219,8 +219,6 @@ sec.ko
 uload_ind.ko
 load_track.ko
 perf_helper.ko
-zsmalloc.ko
-zram.ko
 mi_stack.ko
 mi_ubt.ko
 mtd_blkdevs.ko
