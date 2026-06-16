@@ -1,5 +1,4 @@
 bootprof.ko
-bootmonitor.ko
 mrdump.ko
 aee_aed.ko
 monitor_hang.ko
@@ -208,8 +207,6 @@ systracker.ko
 nxp_i2c.ko
 p73.ko
 tms_device_modules.ko
-mi_stack.ko
-mi_ubt.ko
 mtd_blkdevs.ko
 ofpart.ko
 mtdoops.ko
@@ -218,4 +215,3 @@ chipreg.ko
 mtdblock.ko
 mtd.ko
 io_monitor.ko
-crash_module.ko

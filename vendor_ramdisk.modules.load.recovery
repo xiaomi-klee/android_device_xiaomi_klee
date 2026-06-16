@@ -1,5 +1,4 @@
 bootprof.ko
-bootmonitor.ko
 mrdump.ko
 aee_aed.ko
 monitor_hang.ko
@@ -71,7 +70,6 @@ mtk-smi-dbg.ko
 mtk-icc-core.ko
 mtk-mmdvfs-ftrace.ko
 hwid.ko
-simtray.ko
 mtk-mmdvfs-v3.ko
 mtk-mmdvfs.ko
 mtk-mmdvfs-debug.ko
@@ -218,9 +216,6 @@ mtk_tinysys_ipi.ko
 sec.ko
 uload_ind.ko
 load_track.ko
-perf_helper.ko
-mi_stack.ko
-mi_ubt.ko
 mtd_blkdevs.ko
 ofpart.ko
 mtdoops.ko
@@ -230,6 +225,4 @@ mtdblock.ko
 mtd.ko
 io_monitor.ko
 kshrink_slabd.ko
-crash_module.ko
-mi_t1_gpio.ko
 cam_fs.ko
