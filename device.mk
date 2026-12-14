@@ -268,6 +268,13 @@ PRODUCT_COPY_FILES += \
 $(call inherit-product, hardware/mediatek/overlay/mssi.mk)
 
 PRODUCT_PACKAGES += \
+    KleeCarrierConfigOverlay \
+    KleeFrameworksOverlay \
+    KleeSecureElementOverlay \
+    KleeSettingsOverlay \
+    KleeSystemUIOverlay
+
+PRODUCT_PACKAGES += \
     NcmTetheringOverlay
 
 # Page size
