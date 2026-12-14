@@ -277,6 +277,9 @@ PRODUCT_PACKAGES += \
     KleeSystemUIOverlay
 
 PRODUCT_PACKAGES += \
+    KleeApertureOverlay
+
+PRODUCT_PACKAGES += \
     NcmTetheringOverlay
 
 # Page size
